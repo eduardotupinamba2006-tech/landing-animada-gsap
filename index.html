@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Landing Page Animada — GSAP</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <span class="logo">Nova<b>via</b></span>
+    <div class="nav-links">
+      <a href="#features">Recursos</a>
+      <a href="#stats">Números</a>
+      <a href="#cta">Comece</a>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <h1 class="hero-title">
+      <span class="line">Construa produtos</span>
+      <span class="line">que <em>encantam</em>.</span>
+    </h1>
+    <p class="hero-sub">Uma landing page com animações suaves feitas com <strong>GSAP</strong>, a biblioteca de animação JavaScript mais usada no mercado.</p>
+    <a href="#cta" class="hero-btn">Ver em ação ↓</a>
+    <div class="hero-shape shape-1"></div>
+    <div class="hero-shape shape-2"></div>
+    <div class="hero-shape shape-3"></div>
+  </section>
+
+  <section id="features" class="features">
+    <div class="feature-card">
+      <div class="feature-icon">⚡</div>
+      <h3>Rápido</h3>
+      <p>Animações fluidas rodando a 60fps, com timeline sincronizada do GSAP.</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">🎯</div>
+      <h3>Preciso</h3>
+      <p>Controle fino de easing, duração e sequência de cada elemento.</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">📱</div>
+      <h3>Responsivo</h3>
+      <p>Layout adaptado para qualquer tamanho de tela, do mobile ao desktop.</p>
+    </div>
+  </section>
+
+  <section id="stats" class="stats">
+    <div class="stat">
+      <span class="stat-number" data-target="4800">0</span>
+      <span class="stat-label">Clientes ativos</span>
+    </div>
+    <div class="stat">
+      <span class="stat-number" data-target="120">0</span>
+      <span class="stat-label">Países atendidos</span>
+    </div>
+    <div class="stat">
+      <span class="stat-number" data-target="99">0</span>
+      <span class="stat-label">% de satisfação</span>
+    </div>
+  </section>
+
+  <section id="cta" class="cta">
+    <h2>Pronto para começar?</h2>
+    <p>Junte-se a milhares de times que já usam nossa plataforma.</p>
+    <a href="#" class="cta-btn" onclick="return false;">Criar conta grátis</a>
+  </section>
+
+  <footer>
+    <p>Feito com HTML, CSS, JavaScript e <a href="https://gsap.com/" target="_blank" rel="noopener">GSAP</a>.</p>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
